@@ -299,3 +299,8 @@ La licence MIT autorise à copier, modifier et redistribuer le code. Si vous pub
 
 Une correction ou une idée ? Les **pull requests** et les **issues** sont les bienvenues ici :
 elles profitent à tous les utilisateurs.
+
+## Remerciements
+
+La traduction russe a été suggérée par dengi76 (issue #10).
+
